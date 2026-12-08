@@ -162,3 +162,29 @@ footer {
         font-size: 30px;
     }
 }
+
+/* Segunda versión: sección de beneficios */
+
+.beneficios {
+    padding: 60px 8%;
+    text-align: center;
+    background: #f3e8dc;
+}
+
+.beneficios h2 {
+    margin-bottom: 30px;
+}
+
+.beneficios-lista {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.beneficios-lista div {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 260px;
+}
