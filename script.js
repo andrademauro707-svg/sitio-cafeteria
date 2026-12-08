@@ -6,3 +6,7 @@ console.log("Bienvenido a Café Aroma");
 window.addEventListener("load", function() {
     console.log("La página web se cargó correctamente.");
 });
+// Tercera mejora: mostrar un mensaje de bienvenida
+window.addEventListener("load", function () {
+    console.log("¡Bienvenido a Café Aroma!");
+});
