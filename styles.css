@@ -1,0 +1,164 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fffaf3;
+    color: #3e2723;
+}
+
+.navbar {
+    background: #4e342e;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #ffcc80;
+}
+
+.hero {
+    min-height: 420px;
+    background: linear-gradient(135deg, #795548, #3e2723);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 50px 20px;
+}
+
+.hero-content h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #d7a86e;
+    color: #3e2723;
+    padding: 13px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ffcc80;
+    transform: scale(1.05);
+}
+
+.menu, .nosotros, .contacto {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.menu h2, .nosotros h2, .contacto h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.productos {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.producto {
+    background: white;
+    padding: 30px;
+    width: 260px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.producto:hover {
+    transform: translateY(-8px);
+}
+
+.producto-icono {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.producto h3 {
+    margin-bottom: 12px;
+}
+
+.producto p {
+    margin-bottom: 15px;
+    color: #795548;
+}
+
+.producto strong {
+    color: #a0522d;
+    font-size: 21px;
+}
+
+.nosotros {
+    background: #efebe9;
+}
+
+.nosotros p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.contacto p {
+    margin-bottom: 25px;
+}
+
+footer {
+    background: #3e2723;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        justify-content: center;
+    }
+
+    .navbar ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero-content h2 {
+        font-size: 30px;
+    }
+}
