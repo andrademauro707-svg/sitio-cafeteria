@@ -8,12 +8,12 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: #fffaf3;
-    color: #3e2723;
+    background: #f4f8fb;
+    color: #203040;
 }
 
 .navbar {
-    background: #4e342e;
+    background: #123c55;
     color: white;
     padding: 20px 8%;
     display: flex;
@@ -26,7 +26,7 @@ body {
 .navbar ul {
     display: flex;
     list-style: none;
-    gap: 25px;
+    gap: 22px;
 }
 
 .navbar a {
@@ -36,112 +36,134 @@ body {
 }
 
 .navbar a:hover {
-    color: #ffcc80;
+    color: #79d6cf;
 }
 
 .hero {
-    min-height: 420px;
-    background: linear-gradient(135deg, #795548, #3e2723);
+    min-height: 430px;
+    background: linear-gradient(135deg, #087e8b, #123c55);
+    color: white;
     display: flex;
     justify-content: center;
     align-items: center;
     text-align: center;
-    color: white;
     padding: 50px 20px;
 }
 
 .hero-content h2 {
-    font-size: 42px;
+    font-size: 40px;
     margin-bottom: 20px;
 }
 
 .hero-content p {
-    font-size: 19px;
+    font-size: 18px;
     margin-bottom: 30px;
 }
 
 .btn {
     display: inline-block;
-    background: #d7a86e;
-    color: #3e2723;
+    background: #f4b942;
+    color: #123c55;
+    border: none;
     padding: 13px 25px;
     border-radius: 25px;
     text-decoration: none;
     font-weight: bold;
-    transition: 0.3s;
+    cursor: pointer;
 }
 
 .btn:hover {
-    background: #ffcc80;
-    transform: scale(1.05);
+    background: #ffcf70;
 }
 
-.menu, .nosotros, .contacto {
+.destinos, .paquetes, .contacto {
     padding: 65px 8%;
     text-align: center;
 }
 
-.menu h2, .nosotros h2, .contacto h2 {
+.destinos h2, .paquetes h2, .contacto h2 {
     font-size: 32px;
     margin-bottom: 20px;
 }
 
-.productos {
+.destinos-grid, .paquetes-grid {
     display: flex;
     justify-content: center;
-    gap: 25px;
     flex-wrap: wrap;
+    gap: 25px;
     margin-top: 35px;
 }
 
-.producto {
+.destino, .paquete {
     background: white;
-    padding: 30px;
-    width: 260px;
+    width: 280px;
     border-radius: 15px;
+    overflow: hidden;
     box-shadow: 0 4px 15px rgba(0,0,0,0.1);
     transition: 0.3s;
 }
 
-.producto:hover {
-    transform: translateY(-8px);
+.destino:hover, .paquete:hover {
+    transform: translateY(-7px);
 }
 
-.producto-icono {
-    font-size: 50px;
-    margin-bottom: 15px;
+.destino img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
 }
 
-.producto h3 {
-    margin-bottom: 12px;
+.destino h3, .paquete h3 {
+    margin: 18px 12px 10px;
 }
 
-.producto p {
-    margin-bottom: 15px;
-    color: #795548;
+.destino p, .paquete p {
+    padding: 0 15px 20px;
+    line-height: 1.5;
 }
 
-.producto strong {
-    color: #a0522d;
+.paquetes {
+    background: #e3f1f4;
+}
+
+.paquete {
+    padding: 25px 10px;
+}
+
+.paquete strong {
+    display: block;
+    color: #087e8b;
     font-size: 21px;
+    margin-bottom: 15px;
 }
 
-.nosotros {
-    background: #efebe9;
+.contacto form {
+    max-width: 500px;
+    margin: 30px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
 }
 
-.nosotros p {
-    max-width: 700px;
-    margin: auto;
-    line-height: 1.8;
+.contacto input, .contacto textarea {
+    padding: 14px;
+    border: 1px solid #bdcbd3;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
 }
 
-.contacto p {
-    margin-bottom: 25px;
+.contacto textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#respuesta {
+    margin-top: 20px;
+    font-weight: bold;
 }
 
 footer {
-    background: #3e2723;
+    background: #123c55;
     color: white;
     text-align: center;
     padding: 25px;
@@ -155,36 +177,35 @@ footer {
     .navbar ul {
         justify-content: center;
         flex-wrap: wrap;
-        gap: 15px;
     }
 
     .hero-content h2 {
-        font-size: 30px;
+        font-size: 29px;
     }
 }
-
-/* Segunda versión: sección de beneficios */
-
+/* Segunda mejora: sección de beneficios */
 .beneficios {
     padding: 60px 8%;
     text-align: center;
-    background: #f3e8dc;
+    background-color: #e8f5f4;
 }
 
 .beneficios h2 {
+    color: #123b50;
     margin-bottom: 30px;
 }
 
-.beneficios-lista {
+.beneficios-contenedor {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
     gap: 25px;
 }
 
-.beneficios-lista div {
+.beneficios-contenedor div {
     background: white;
     padding: 25px;
     border-radius: 12px;
     max-width: 260px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
 }
