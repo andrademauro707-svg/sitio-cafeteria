@@ -1,12 +1,19 @@
 
-// Mensaje de bienvenida en la consola
-console.log("Bienvenido a Café Aroma");
+console.log("Bienvenido a Explora Ecuador");
 
-// Mensaje al cargar la página
-window.addEventListener("load", function() {
-    console.log("La página web se cargó correctamente.");
+const formulario = document.getElementById("formulario");
+
+formulario.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const nombre = document.getElementById("nombre").value;
+
+    document.getElementById("respuesta").textContent =
+        "¡Gracias, " + nombre + "! Tu solicitud ha sido registrada.";
+
+    formulario.reset();
 });
-// Tercera mejora: mostrar un mensaje de bienvenida
+// Tercera mejora: mensaje de bienvenida
 window.addEventListener("load", function () {
-    console.log("¡Bienvenido a Café Aroma!");
+    console.log("¡Bienvenido a Explora Ecuador!");
 });
